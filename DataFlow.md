@@ -1,5 +1,3 @@
-# Data Flow
-
 ```mermaid
 ---
 title: Select Search Tag

@@ -1,5 +1,3 @@
-# Meme Vault
-
 ## Wire Frame of UI
 
 [Source](https://excalidraw.com/#json=a_QS2AmxmmMNCFAoU9-PP,W1yWjtJ_ACfRuJLhAzwAyw)

@@ -1,5 +1,3 @@
-# Database Tables
-
 The single table uses a composite key of `meme_url` and `tag`
 
 ```mermaid
